@@ -1,0 +1,13 @@
+{
+  "name": "Vault Terminal · Agent Studio",
+  "short_name": "VaultTerminal",
+  "description": "Multi-layer AI agent system. Works with OpenRouter, Ollama and paid APIs.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080e0d",
+  "theme_color": "#080e0d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
